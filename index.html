@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abiskar Edits</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+    }
+
+    header h2 {
+      color: #ff4d4d;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      color: #ff4d4d;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+                  url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1400&q=80') center/cover;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff4d4d;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin: 5px;
+    }
+
+    .btn:hover {
+      background: #e63939;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 32px;
+      color: #ff4d4d;
+    }
+
+    .about p {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    .services, .pricing, .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(255, 77, 77, 0.15);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #ff4d4d;
+    }
+
+    .card p {
+      font-size: 15px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      margin-top: 30px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>Abiskar Edits</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Professional Video Editing Services</h1>
+    <p>I create reels, shorts, YouTube videos, and promo edits for creators and businesses.</p>
+    <a href="#portfolio" class="btn">View Portfolio</a>
+    <a href="#contact" class="btn">Order Now</a>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      Hi, I am Abiskar. I am a freelance video editor. I help creators, brands, and businesses
+      with high-quality video editing for social media, YouTube, and promotions. My goal is to
+      deliver creative, clean, and professional videos at a fair price.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">My Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Reel Editing</h3>
+        <p>Professional Instagram reel editing with effects, subtitles, and transitions.</p>
+      </div>
+      <div class="card">
+        <h3>YouTube Editing</h3>
+        <p>Clean and engaging edits for YouTube videos, vlogs, and tutorials.</p>
+      </div>
+      <div class="card">
+        <h3>Shorts Editing</h3>
+        <p>Fast-paced short video edits for social media growth and engagement.</p>
+      </div>
+      <div class="card">
+        <h3>Promo Videos</h3>
+        <p>Creative promotional video edits for businesses, products, and personal brands.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2 class="section-title">Portfolio</h2>
+    <div class="portfolio">
+      <div class="card">
+        <h3>Sample Video 1</h3>
+        <p>Add your YouTube, Drive, or Instagram video link here.</p>
+      </div>
+      <div class="card">
+        <h3>Sample Video 2</h3>
+        <p>Add your edited reel or short clip here.</p>
+      </div>
+      <div class="card">
+        <h3>Sample Video 3</h3>
+        <p>Show your best work to attract clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2 class="section-title">Pricing</h2>
+    <div class="pricing">
+      <div class="card">
+        <h3>Basic</h3>
+        <p>₹499</p>
+        <p>1 short video edit<br>Simple cuts<br>Basic transitions</p>
+      </div>
+      <div class="card">
+        <h3>Standard</h3>
+        <p>₹999</p>
+        <p>1 reel or short edit<br>Subtitles<br>Transitions<br>Music sync</p>
+      </div>
+      <div class="card">
+        <h3>Premium</h3>
+        <p>₹1999</p>
+        <p>Advanced editing<br>Color correction<br>Effects<br>High-quality export</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Want to order a video edit? Contact me now.</p>
+    <p>Email: abiskarnoya@gmail.com</p>
+    <p>WhatsApp: +91 9883751478</p>
+    <p>Instagram: @abiskar.08</p>
+    <a href="https://wa.me/919883751478
+" class="btn">Chat on WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Abiskar Edits. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
